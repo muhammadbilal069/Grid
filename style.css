@@ -1,0 +1,70 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+
+}
+.grid-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(39, 39, 39);
+    background-color: rgb(132, 172, 132);
+}
+
+.grid{
+    width: 90%;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows:repeat(10, 1fr);
+    grid-template-columns: 0.5fr 10% 10% 1fr 1fr 10% ;
+    gap: 1%;
+    padding: 40px;
+    grid-template-areas:
+    "box1 box2 box4 box7 box11 box17"
+    "box1 box2 box4 box7 box11 box18"
+    "box1 box2 box4 box7 box12 box19"
+    "box1 box2 box4 box8 box12 box20"
+    "box1 box2 box5 box8 box13 box21"
+    "box1 box2 box5 box8 box13 box22"
+    "box1 box3 box5 box9 box14 box23"
+    "box1 box3 box5 box9 box14 box24"
+    "box1 box3 box6 box9 box15 box25"
+    "box1 box3 box6 box10 box15 box26"
+    "box1 box3 box6 box10 box16 box27"
+    "box1 box3 box6 box10 box16 box28" ;
+    ;
+}
+
+
+
+#box1{grid-area: box1;}
+#box2{grid-area: box2;}
+#box3{grid-area: box3;}
+#box4{grid-area: box4;}
+#box5{grid-area: box5;}
+#box6{grid-area: box6;}
+#box7{grid-area: box7;}
+#box8{grid-area: box8;}
+#box9{grid-area: box9;}
+#box10{grid-area: box10;}
+#box11{grid-area:box11;}
+#box12{grid-area: box12;}
+#box13{grid-area: box13;}
+#box14{grid-area: box14;}
+#box15{grid-area: box15;}
+#box16{grid-area: box16;}
+#box17{grid-area: box17;}
+#box18{grid-area: box18;}
+#box19{grid-area: box19;}
+#box20{grid-area: box20;}
+#box21{grid-area: box21;}
+#box22{grid-area: box22;}
+#box23{grid-area:box23;}
+#box24{grid-area: box24;}
+#box25{grid-area: box25;}
+#box26{grid-area: box26;}
+#box27{grid-area: box27;}
+#box28{grid-area: box28;}
